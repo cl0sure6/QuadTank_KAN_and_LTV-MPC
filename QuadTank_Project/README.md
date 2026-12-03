@@ -5,7 +5,7 @@ anything in it.
 
 ## Current — `revision/`
 
-The pipeline behind the present manuscript. Numbered stage scripts regenerate every
+The pipeline behind the published article (doi:10.1016/j.jprocont.2026.103900). Numbered stage scripts regenerate every
 dataset, model, result file, figure and table it reports. See
 [`revision/README.md`](revision/README.md).
 

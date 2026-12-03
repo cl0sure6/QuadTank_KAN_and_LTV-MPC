@@ -1,13 +1,29 @@
 # Structural guarantees in the approximation of model predictive control laws
 
-**Author:** Adilkhan Salkimbayev — **Licence:** Apache-2.0 — **Status:** major revision under review at *Journal of Process Control*
+**Author:** Adilkhan Salkimbayev — **Licence:** Apache-2.0 — **Published in** *Journal of Process Control* (2026), [doi:10.1016/j.jprocont.2026.103900](https://doi.org/10.1016/j.jprocont.2026.103900)
 
 Code and data for a study of which guarantees survive an offline
 approximation of a linear time-varying MPC law, and which only appear to, on the Johansson quadruple-tank
 benchmark in both its minimum-phase (MP) and non-minimum-phase (NMP) configurations.
 
-Everything reported in the accompanying manuscript is produced by the numbered stage
+Everything reported in the published article is produced by the numbered stage
 scripts in [`QuadTank_Project/revision/`](QuadTank_Project/revision). Start there.
+
+If you use this code or its results, please cite the article:
+
+```bibtex
+@article{salkimbayev2026structural,
+  author  = {Salkimbayev, Adilkhan},
+  title   = {Structural guarantees in the approximation of model predictive control laws:
+             A shape-constrained polynomial read-out},
+  journal = {Journal of Process Control},
+  year    = {2026},
+  pages   = {103900},
+  doi     = {10.1016/j.jprocont.2026.103900}
+}
+```
+
+The volume number will be added once the article is assigned to an issue.
 
 ---
 
@@ -172,6 +188,15 @@ changes behind it are:
   The manuscript had quoted 6 % overflows without it, a figure from a superseded version
   of the law that no stage reproduced. On the paper's own experiments removing the guard
   causes no overflow, and the claim is withdrawn.
+
+### Accepted and published
+
+The article was accepted on 16 November 2026 without further changes and published as
+[doi:10.1016/j.jprocont.2026.103900](https://doi.org/10.1016/j.jprocont.2026.103900).
+Corrections at the proof stage touched only the affiliation, a keyword, a reference
+volume and the declarations; no result changed. The tag
+[`submitted-jpc-r2-2026-10-31`](https://github.com/cl0sure6/QuadTank_KAN_and_LTV-MPC/tree/submitted-jpc-r2-2026-10-31)
+therefore remains the reproduction target for every number in the published article.
 
 ---
 

@@ -1,4 +1,4 @@
-# Reproducible pipeline for the manuscript
+# Reproducible pipeline for the published article
 
 Every number, figure and table in the paper is produced by the numbered stage scripts
 in this directory. Run them in order from here; each writes into `data/`, `models/`,
